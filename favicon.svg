@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <!-- Lazunova · Song Đao Nguyệt Miêu (03-hac-kim-gold, no-ring) — 100% Transparent True Mask Knockout, Zero Border -->
+  <defs>
+    <linearGradient id="emblem-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7DC"/>
+      <stop offset="35%" stop-color="#ECD08F"/>
+      <stop offset="70%" stop-color="#D9B66A"/>
+      <stop offset="100%" stop-color="#9E7528"/>
+    </linearGradient>
+    <g id="single-dao">
+      <path d="M 188,332 C 226,282 284,228 344,178 C 368,158 386,136 398,112 C 394,148 378,184 348,218 C 298,272 246,314 204,344 Z"/>
+      <path d="M 164,316 C 178,334 196,350 218,360 C 202,364 186,356 174,344 C 164,334 160,324 164,316 Z"/>
+      <path d="M 176,346 C 162,362 146,378 130,390 L 140,400 C 156,388 172,372 186,356 Z"/>
+      <circle cx="126" cy="402" r="11" fill="none" stroke="currentColor" stroke-width="5.5"/>
+    </g>
+    <path id="single-dao-fuller" d="M 222,306 C 266,262 314,218 358,176" fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
+    <path id="moon-to-s-tail" d="M 124,186 C 86,258 102,350 168,396 C 226,436 314,436 376,388 C 420,354 440,312 436,272 C 433,246 442,232 456,228 C 464,225 466,216 458,211 C 446,204 428,214 420,234 C 410,258 418,288 408,322 C 394,366 346,398 286,400 C 226,402 176,376 146,336 C 114,292 110,238 124,186 Z"/>
+    <path id="cat-ears-crown" d="M 142,170 C 145,134 152,102 166,84 C 175,72 188,76 204,96 C 214,108 222,117 230,122 C 246,118 266,118 282,122 C 290,117 298,108 308,96 C 324,76 337,72 346,84 C 360,102 367,134 370,170 C 356,150 340,139 320,133 C 297,127 278,127 256,127 C 234,127 215,127 192,133 C 172,139 156,150 142,170 Z"/>
+    <g id="cat-inner-ears">
+      <path d="M 166,130 C 165,112 169,98 176,94 C 183,91 193,103 199,118 C 187,121 176,125 166,130 Z"/>
+      <path d="M 346,130 C 347,112 343,98 336,94 C 329,91 319,103 313,118 C 325,121 336,125 346,130 Z"/>
+    </g>
+    <path id="center-star" d="M 256,214 Q 256,256 298,256 Q 256,256 256,298 Q 256,256 214,256 Q 256,256 256,214 Z"/>
+
+    <mask id="center-star-mask">
+      <rect width="512" height="512" fill="white"/>
+      <circle cx="256" cy="256" r="9" fill="black"/>
+    </mask>
+    <mask id="bg-elements-mask">
+      <rect width="512" height="512" fill="white"/>
+      <g color="black" fill="black" stroke="black" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+        <use href="#single-dao"/>
+        <use href="#single-dao" transform="translate(512,0) scale(-1,1)"/>
+      </g>
+      <use href="#center-star" fill="black" stroke="black" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M 192,380 Q 192,391 203,391 Q 192,391 192,402 Q 192,391 181,391 Q 192,391 192,380 Z" fill="black"/>
+      <path d="M 220,404 A 144,144 0 0,0 278,410" fill="none" stroke="black" stroke-width="3.6" stroke-linecap="round"/>
+    </mask>
+    <mask id="ears-mask">
+      <rect width="512" height="512" fill="white"/>
+      <use href="#cat-inner-ears" fill="black"/>
+      <g color="black" fill="black" stroke="black" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+        <use href="#single-dao"/>
+        <use href="#single-dao" transform="translate(512,0) scale(-1,1)"/>
+      </g>
+    </mask>
+    <mask id="saber-back-mask">
+      <rect width="512" height="512" fill="white"/>
+      <use href="#single-dao" color="black" fill="black" stroke="black" stroke-width="13" stroke-linejoin="round"/>
+      <use href="#center-star" fill="black" stroke="black" stroke-width="11" stroke-linejoin="round"/>
+      <use href="#single-dao-fuller" transform="translate(512,0) scale(-1,1)"/>
+    </mask>
+    <mask id="saber-front-mask">
+      <rect width="512" height="512" fill="white"/>
+      <use href="#center-star" fill="black" stroke="black" stroke-width="11" stroke-linejoin="round"/>
+      <use href="#single-dao-fuller"/>
+    </mask>
+  </defs>
+
+  <g color="#E8CB84" fill="url(#emblem-grad)">
+    <g mask="url(#bg-elements-mask)">
+      <use href="#moon-to-s-tail"/>
+    </g>
+    <use href="#cat-ears-crown" mask="url(#ears-mask)"/>
+    <g mask="url(#saber-back-mask)">
+      <use href="#single-dao" transform="translate(512,0) scale(-1,1)"/>
+    </g>
+    <g mask="url(#saber-front-mask)">
+      <use href="#single-dao"/>
+    </g>
+    <use href="#center-star" mask="url(#center-star-mask)"/>
+    <circle cx="256" cy="256" r="3.8"/>
+    <path d="M 256,82 Q 256,95 269,95 Q 256,95 256,108 Q 256,95 243,95 Q 256,95 256,82 Z"/>
+    <path d="M 68,144 Q 68,158 82,158 Q 68,158 68,172 Q 68,158 54,158 Q 68,158 68,144 Z"/>
+    <path d="M 454,154 Q 454,168 468,168 Q 454,168 454,182 Q 454,168 440,168 Q 454,168 454,154 Z"/>
+    <path d="M 256,434 Q 256,445 267,445 Q 256,445 256,456 Q 256,445 245,445 Q 256,445 256,434 Z"/>
+    <path d="M 458,314 Q 458,324 468,324 Q 458,324 458,334 Q 458,324 448,324 Q 458,324 458,314 Z"/>
+    <circle cx="58" cy="204" r="4.2"/>
+    <circle cx="62" cy="264" r="2.8"/>
+    <circle cx="216" cy="88" r="3"/>
+    <circle cx="296" cy="88" r="3"/>
+    <circle cx="468" cy="274" r="3.4"/>
+    <circle cx="432" cy="364" r="3"/>
+    <circle cx="192" cy="438" r="3.6"/>
+    <circle cx="320" cy="438" r="3.6"/>
+  </g>
+</svg>
