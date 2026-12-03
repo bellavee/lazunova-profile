@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <!--
+    LAZUNOVA · SONG ĐAO NGUYỆT MIÊU — REMOTION LAYERED MASTER SVG
+    Canvas: 512x512 | Center pivot: (256, 256)
+    Motion design note:
+    Upper moving layers (saber-left, saber-right, center-star) use `paint-order="stroke fill"`
+    with a dark Hắc Kim halo stroke (#07070a) so every layer can animate independently in Remotion
+    (slash-in, spring-pop, rotate) while keeping dynamic negative-space separation on every frame!
+  -->
+
+  <!-- LAYER 01: Outer True-Circle Celestial Arcs (pivot: 256 256 -> slow continuous rotate) -->
+  <g id="layer-ring-arcs" fill="none" stroke="#f4e7c6" stroke-linecap="round">
+    <path d="M 74,234 A 184,184 0 0,1 114,142" stroke-width="2.4"/>
+    <path d="M 220,75 A 184,184 0 0,1 292,75" stroke-width="2.2" opacity="0.88"/>
+    <path d="M 398,142 A 184,184 0 0,1 428,194" stroke-width="2.4"/>
+    <path d="M 398,376 A 184,184 0 0,1 296,436" stroke-width="2.2" opacity="0.85"/>
+    <path d="M 372,164 A 148,148 0 0,1 400,214" stroke-width="1.8" stroke-dasharray="4 7" opacity="0.72"/>
+  </g>
+
+  <!-- LAYER 02: Seamless Crescent Moon + Slender S-Wave Cat Tail (pivot: 256 310 -> gentle float/sway) -->
+  <g id="layer-moon-tail">
+    <path fill="#f4e7c6"
+          d="M 124,186
+             C 86,258 102,350 168,396
+             C 228,438 320,434 382,386
+             C 422,354 440,312 436,272
+             C 433,246 442,232 456,228
+             C 464,225 466,216 458,211
+             C 446,204 428,214 420,234
+             C 410,258 418,288 408,322
+             C 394,366 346,396 286,398
+             C 226,400 176,376 146,336
+             C 114,292 110,238 124,186
+             Z"/>
+    <!-- Inner crescent belly star + dewdrop accent -->
+    <g id="moon-belly-details">
+      <path d="M 192,380 Q 192,391 203,391 Q 192,391 192,402 Q 192,391 181,391 Q 192,391 192,380 Z" fill="#07070a"/>
+      <circle cx="172" cy="378" r="3.6" fill="#07070a"/>
+      <path d="M 220,404 A 144,144 0 0,0 278,410" fill="none" stroke="#07070a" stroke-width="3.6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- LAYER 03: Sleek Cat Ears Crown (pivot: 256 135 -> spring scaleY/translateY pop) -->
+  <g id="layer-cat-ears">
+    <path fill="#f4e7c6" fill-rule="evenodd"
+          d="M 142,170
+             C 145,134 152,102 166,84
+             C 175,72 188,76 204,96
+             C 214,108 222,117 230,122
+             C 246,118 266,118 282,122
+             C 290,117 298,108 308,96
+             C 324,76 337,72 346,84
+             C 360,102 367,134 370,170
+             C 356,150 340,139 320,133
+             C 297,127 278,127 256,127
+             C 234,127 215,127 192,133
+             C 172,139 156,150 142,170
+             Z
+             M 166,130 C 165,112 169,98 176,94 C 183,91 193,103 199,118 C 187,121 176,125 166,130 Z
+             M 346,130 C 347,112 343,98 336,94 C 329,91 319,103 313,118 C 325,121 336,125 346,130 Z"/>
+  </g>
+
+  <!-- LAYER 04: SONG ĐAO — Left/Back Curved Saber (pivot: 256 256 -> diagonal slash-in from bottom-right) -->
+  <g id="layer-saber-left" transform="translate(512,0) scale(-1,1)">
+    <!-- Dynamic dark halo underneath for clean motion knockout -->
+    <g fill="#07070a" stroke="#07070a" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 188,332 C 226,282 284,228 344,178 C 368,158 386,136 398,112 C 394,148 378,184 348,218 C 298,272 246,314 204,344 Z"/>
+      <path d="M 164,316 C 178,334 196,350 218,360 C 202,364 186,356 174,344 C 164,334 160,324 164,316 Z"/>
+      <path d="M 176,346 C 162,362 146,378 130,390 L 140,400 C 156,388 172,372 186,356 Z"/>
+      <circle cx="126" cy="402" r="11" fill="none" stroke-width="16"/>
+    </g>
+    <!-- Saber shape -->
+    <g fill="#f4e7c6">
+      <path d="M 188,332 C 226,282 284,228 344,178 C 368,158 386,136 398,112 C 394,148 378,184 348,218 C 298,272 246,314 204,344 Z"/>
+      <path d="M 164,316 C 178,334 196,350 218,360 C 202,364 186,356 174,344 C 164,334 160,324 164,316 Z"/>
+      <path d="M 176,346 C 162,362 146,378 130,390 L 140,400 C 156,388 172,372 186,356 Z"/>
+      <circle cx="126" cy="402" r="11" fill="none" stroke="#f4e7c6" stroke-width="5.5"/>
+      <path d="M 222,306 C 266,262 314,218 358,176" fill="none" stroke="#07070a" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- LAYER 05: SONG ĐAO — Right/Front Curved Saber (pivot: 256 256 -> diagonal slash-in from bottom-left) -->
+  <g id="layer-saber-right">
+    <!-- Dynamic dark halo underneath for clean motion knockout -->
+    <g fill="#07070a" stroke="#07070a" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 188,332 C 226,282 284,228 344,178 C 368,158 386,136 398,112 C 394,148 378,184 348,218 C 298,272 246,314 204,344 Z"/>
+      <path d="M 164,316 C 178,334 196,350 218,360 C 202,364 186,356 174,344 C 164,334 160,324 164,316 Z"/>
+      <path d="M 176,346 C 162,362 146,378 130,390 L 140,400 C 156,388 172,372 186,356 Z"/>
+      <circle cx="126" cy="402" r="11" fill="none" stroke-width="16"/>
+    </g>
+    <!-- Saber shape -->
+    <g fill="#f4e7c6">
+      <path d="M 188,332 C 226,282 284,228 344,178 C 368,158 386,136 398,112 C 394,148 378,184 348,218 C 298,272 246,314 204,344 Z"/>
+      <path d="M 164,316 C 178,334 196,350 218,360 C 202,364 186,356 174,344 C 164,334 160,324 164,316 Z"/>
+      <path d="M 176,346 C 162,362 146,378 130,390 L 140,400 C 156,388 172,372 186,356 Z"/>
+      <circle cx="126" cy="402" r="11" fill="none" stroke="#f4e7c6" stroke-width="5.5"/>
+      <path d="M 222,306 C 266,262 314,218 358,176" fill="none" stroke="#07070a" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- LAYER 06: Center 4-Point Star Gem (pivot: 256 256 -> spring bloom + slow pulse) -->
+  <g id="layer-center-star">
+    <path d="M 256,214 Q 256,256 298,256 Q 256,256 256,298 Q 256,256 214,256 Q 256,256 256,214 Z"
+          fill="#f4e7c6" stroke="#07070a" stroke-width="11" stroke-linejoin="round" paint-order="stroke fill"/>
+    <circle cx="256" cy="256" r="9" fill="#07070a"/>
+    <circle cx="256" cy="256" r="3.8" fill="#f4e7c6"/>
+  </g>
+
+  <!-- LAYER 07: Outer Celestial 4-Point Sparkles (animate each child id for staggered twinkle!) -->
+  <g id="layer-sparkles" fill="#f4e7c6">
+    <path id="sparkle-top" d="M 256,82 Q 256,95 269,95 Q 256,95 256,108 Q 256,95 243,95 Q 256,95 256,82 Z"/>
+    <path id="sparkle-left" d="M 68,144 Q 68,158 82,158 Q 68,158 68,172 Q 68,158 54,158 Q 68,158 68,144 Z"/>
+    <path id="sparkle-right-top" d="M 454,154 Q 454,168 468,168 Q 454,168 454,182 Q 454,168 440,168 Q 454,168 454,154 Z"/>
+    <path id="sparkle-bottom" d="M 256,434 Q 256,445 267,445 Q 256,445 256,456 Q 256,445 245,445 Q 256,445 256,434 Z"/>
+    <path id="sparkle-right-low" d="M 458,314 Q 458,324 468,324 Q 458,324 458,334 Q 458,324 448,324 Q 458,324 458,314 Z"/>
+  </g>
+
+  <!-- LAYER 08: Constellation Dots (gentle opacity breathing) -->
+  <g id="layer-dots" fill="#f4e7c6">
+    <circle cx="58" cy="204" r="4.2"/>
+    <circle cx="62" cy="264" r="2.8"/>
+    <circle cx="216" cy="88" r="3"/>
+    <circle cx="296" cy="88" r="3"/>
+    <circle cx="468" cy="274" r="3.4"/>
+    <circle cx="432" cy="364" r="3"/>
+    <circle cx="192" cy="438" r="3.6"/>
+    <circle cx="332" cy="434" r="3"/>
+  </g>
+</svg>
