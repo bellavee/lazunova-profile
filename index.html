@@ -399,6 +399,9 @@
       letter-spacing: 0.04em;
       color: var(--muted);
     }
+    footer .legal { margin-left: 14px; white-space: nowrap; }
+    footer .legal a { text-decoration: underline; text-decoration-color: var(--line-hi); text-underline-offset: 3px; }
+    footer .legal a:hover { color: var(--gold-hi); }
 
     /* ---------- Desktop: content left, Lazu in the moon right ---------- */
     @media (min-width: 960px) {
@@ -561,7 +564,7 @@
         </div>
       </section>
 
-      <footer>© 2026 Lazunova · @lazunobel</footer>
+      <footer>© 2026 Lazunova · @lazunobel <span class="legal"><a href="/privacy">Privacy</a> · <a href="/tos">Terms</a></span></footer>
     </div>
   </div>
   </div>
