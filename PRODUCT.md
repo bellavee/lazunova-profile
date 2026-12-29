@@ -12,14 +12,14 @@ Two audiences, weighted equally:
 - Existing fans (Lazu Nation) coming back for Discord, the donation page or the live schedule.
 
 ## Product Purpose
-lazunova.vip is the link hub for the Vietnamese VTuber Lazunova. It sends visitors to every platform and tells them when Lazu is live. Success: a visitor reaches the platform they came for in one tap and knows the live schedule.
+lazunova.com is the link hub for the Vietnamese VTuber Lazunova. It sends visitors to every platform and tells them when Lazu is live. Success: a visitor reaches the platform they came for in one tap and knows the live schedule.
 
 ## Operating Context
 Visitors arrive mostly on phones from social bios, often late at night around stream time. Streams run Friday and Saturday at 22:00 (GMT+7).
 
 ## Capabilities and Constraints
-- Static single-page site on GitHub Pages, custom domain `lazunova.vip` (CNAME). No build step.
-- Six links. The user first asked for equal weight, then chose the "waiting room" structure in which YouTube is the primary button and the other five sit together in one panel: YouTube `https://youtube.com/@Lazunobel`, Facebook `https://facebook.com/lazunobel`, TikTok `https://tiktok.com/@lazunobel`, Discord `https://discord.gg/lazu-nation`, Email `mailto:lazuri.broceliande@gmail.com`, Support `https://donation.lazunova.vip`.
+- Static site served by Caddy on Oracle at `lazunova.com`. No build step. Deploy the public static files to Oracle from the oracle-instance workspace. Pushing this repository does not publish the site.
+- Six links. The user first asked for equal weight, then chose the "waiting room" structure in which YouTube is the primary button and the other five sit together in one panel: YouTube `https://youtube.com/@Lazunobel`, Facebook `https://facebook.com/lazunobel`, TikTok `https://tiktok.com/@lazunobel`, Discord `https://discord.lazunova.com`, Email `mailto:lazuri.broceliande@gmail.com`, Support `https://donation.lazunova.com`.
 - Also shows: the live schedule ("Thứ 6 & Thứ 7 · 22:00", GMT+7) and a short lore line.
 - Language: Vietnamese.
 
