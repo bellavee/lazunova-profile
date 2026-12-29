@@ -5,7 +5,7 @@ primary_target: "index.html"
 related_targets: []
 ---
 
-# lazunova.vip (index.html)
+# lazunova.com (index.html)
 
 Scope: the whole link hub page. Visitor mode: Persuade (the visitor taps through to a platform). Phone first, desktop second.
 Audience: newcomers from social bios and returning Lazu Nation fans, often at night near stream time.
